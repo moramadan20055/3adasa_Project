@@ -1,0 +1,100 @@
+/* الحاوية الكبيرة للكروت */
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: right;
+  direction: rtl;
+  padding: 40px;
+}
+
+.custom-card {
+  position: relative;
+  width: 300px;
+  height: 180px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+}
+
+.hover-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ff6a00, #ee0979); /* تدرج احترافي */
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+
+.custom-card:hover .hover-bg {
+  opacity: 1;
+}
+
+.card-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  color: white;
+  margin-right: 20px;
+}
+
+.icon-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  color: #ff6a00;
+  font-size: 22px;
+  transition: all 0.3s ease;
+}
+
+.custom-card:hover .icon-container {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.card-inner h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-inner p {
+  margin-top: 5px;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.custom-card:hover p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* سهم العودة */
+.back-arrow {
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+
+  transform: translateX(-50);
+}

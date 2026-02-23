@@ -1,0 +1,73 @@
+:root {
+  --main-color: #f46b13 !important;
+}
+.nav-color {
+  background-color: rgba(0, 0, 0, 0.7) !important;
+}
+.bg-main {
+  background-color: #f46b13;
+}
+.search-icon {
+  color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+.search-icon:hover {
+  color: #f46b13 !important;
+
+  border: 1px solid gray;
+}
+.nav-container {
+  background-color: #121212;
+  padding: 10px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.custom-nav .nav-link {
+  color: #fff;
+  border-radius: 40px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+
+.custom-nav .nav-link.active {
+  background-color: #ff5700 !important;
+}
+
+.custom-nav .nav-link:hover:not(.active) {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+body {
+  background-color: #121212; /* الخلفية الغامقة */
+}
+
+.logo-title {
+  font-family: 'Cairo', sans-serif; /* يفضل استخدام خط Cairo */
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.logo-subtitle {
+  font-family: 'Cairo', sans-serif;
+  color: #ff5700; /* اللون البرتقالي من الصورة */
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+/* لو حابب تعمل تأثير بسيط على الأيقونة */
+.logo-icon img {
+  filter: drop-shadow(0 0 5px rgba(255, 87, 0, 0.2));
+}
+.cursor-pointer{
+  cursor: pointer;
+}

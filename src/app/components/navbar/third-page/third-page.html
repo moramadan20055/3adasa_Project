@@ -1,0 +1,36 @@
+<section id="firstSection" class="d-flex justify-content-center flex-column p-5">
+  <app-button text="من نحن"></app-button>
+  <p class="fw-bold fs-1 m-0">مهمتنا هي <span class="text-color">الإعلام والإلهام</span></p>
+  <p class="lead w-50 text-center" style="color: rgba(255, 255, 255,0.7);">مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك
+    معكم أسرار
+    المحترفين ونصائح عملية لتطوير مهاراتكم. نحن شغوفون بمشاركة المعرفة ومساعدة المصورين على تنمية مهاراتهم من خلال محتوى
+    عالي الجودة.
+
+  </p>
+
+  <app-boxes-4></app-boxes-4>
+
+</section>
+
+
+
+<section id="secondSection" class="d-flex justify-content-center flex-column p-5">
+  <p class="fw-bold fs-1 m-0 title"> قيمنا </p>
+  <p class="lead w-50 text-center" style="color: rgba(255, 255, 255,0.7);">المبادئ التي توجه كل ما نقوم بإنشائه
+
+  </p>
+  <app-boxes-second-section-4></app-boxes-second-section-4>
+
+
+</section>
+<section id="thirdSection" class="d-flex justify-content-center flex-column p-5">
+  <app-button [text]="'فريقنا'"></app-button>
+  <p class="fw-bold fs-1 m-0 "> تعرف على كتابنا </p>
+  <p class="lead w-50 text-center" style="color: rgba(255, 255, 255,0.7);"> فريقنا من المصورين والكتاب ذوي الخبرة شغوفون
+    بمشاركة معرفتهم مع المجتمع.
+
+  </p>
+  <app-all-writers [writers]="allarticles.posts"></app-all-writers>
+
+
+</section>

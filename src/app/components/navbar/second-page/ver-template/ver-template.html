@@ -1,0 +1,43 @@
+<section class="articles-grid" >
+  @for (item of dataFromParent; track $index) {
+
+  <div class="card">
+    <div class="image-container">
+      <img [src]="item.image" alt="Golden Hour">
+      <span class="badge">{{item.category}}</span>
+    </div>
+
+    <div class="content">
+      <div class="meta">
+        <span><i class="far fa-clock"></i> {{item.readTime}} </span>
+        <span>•</span>
+        <span>15 يناير 2026</span>
+      </div>
+
+      <h2 class="title">{{item.title}}</h2>
+
+      <p class="description">
+       {{item.excerpt}}
+      </p>
+
+      <div class="footer">
+        <div class="author">
+          <img [src]="item.author.avatar" alt="سالم أحمد">
+          <div class="author-info">
+            <span class="name">{{item.author.name}} </span>
+            <span class="role"> {{item.author.role}}</span>
+          </div>
+        </div>
+        <button class="arrow-btn">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+    }
+
+
+
+</section>
+

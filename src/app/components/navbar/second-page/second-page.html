@@ -1,0 +1,44 @@
+<section id="firstSection" class="d-flex justify-content-center flex-column p-5">
+  <app-button [icon]="'fa-solid fa-book'" [text]="'مدونتنا '"></app-button>
+  <p class="fw-bold fs-1 m-0">استكشف <span class="text-color">مقالاتنا</span></p>
+  <p class="lead" style="color: rgba(255, 255, 255,0.7);"> اكتشف الدروس والرؤى وأفضل الممارسات للتطوير الحديث</p>
+
+
+</section>
+<section style="background-color: rgba(0, 0, 0,0.9);">
+
+
+  <header class="filter-header">
+    <div class="container-fluid">
+      <div class="filter-wrapper">
+        <div class="search-container">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" class="search-input" placeholder="ابحث في المقالات...">
+        </div>
+
+        <div class="categories-list">
+          <button routerLink="allCategorise" routerLinkActive="active" class="filter-btn ">جميع المقالات</button>
+          <button routerLink="firstCategory" routerLinkActive="active" class="filter-btn">إضاءة</button>
+          <button routerLink="secondCategory" routerLinkActive="active" class="filter-btn">بورتريه</button>
+          <button routerLink="thirdCategory" routerLinkActive="active" class="filter-btn">مناظر طبيعية</button>
+          <button routerLink="forthCategory" routerLinkActive="active" class="filter-btn">تقنيات</button>
+          <button routerLink="fifthCategory" routerLinkActive="active" class="filter-btn">معدات</button>
+        </div>
+
+
+
+      </div>
+    </div>
+  </header>
+  <router-outlet></router-outlet>
+  <!-- <app-all-categorise></app-all-categorise>
+ <app-first-category></app-first-category>
+   <app-second-category></app-second-category>
+  <app-third-category></app-third-category>
+   <app-forth-category></app-forth-category>
+  <app-fifth-category></app-fifth-category> -->
+
+
+
+  <!-- <app-ver-template [dataFromParent]="data.posts"></app-ver-template>  -->
+</section>

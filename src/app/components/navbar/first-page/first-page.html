@@ -1,0 +1,66 @@
+<section id="firstSection" class="d-flex justify-content-center flex-column p-5 vh-100">
+  <app-button [text]="'مرحبا بك فى عدسة'"></app-button>
+  <p class="fw-bold fs-1 m-0">اكتشف <span class="text-color">فن</span></p>
+  <p class="fw-bold fs-1">التصوير الفوتوغرافي</p>
+  <p class="lead" style="color: rgba(255, 255, 255,0.7);">انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في
+    التصوير.</p>
+  <div class="d-flex gap-2">
+
+    <button routerLink="/blog" type="button"
+      class="btn btn-primary btn-lg rounded-pill text-white border-0 first-btn ">استكشف
+      المقالات<span class="me-2"><i class="fa-solid fa-arrow-left-long"></i></span></button>
+    <button routerLink="/about" type="button"
+      class="btn btn-secondary btn-lg rounded-pill text-white bg-transparent second-btn"> <span class="ms-2"><i
+          class="fa-solid fa-circle-exclamation"></i></span>اكتشف المزيد</button>
+  </div>
+  <app-boxes-4></app-boxes-4>
+
+</section>
+
+<section id="secondSection">
+  <div class="container">
+
+    <app-button [text]="'مميز'"></app-button>
+    <p class="text-white fw-bold fs-1 mt-3">مقالات مختارة</p>
+    <div class="d-flex justify-content-between align-items-center">
+      <p class="lead text-secondary fw-semibold">محتوى منتقى لبدء رحلة تعلمك</p>
+      <button routerLink="/blog" class="fw-bold p-3 rounded-3 text-white border-0"
+        style="background-color: #FB5700;">عرض الكل <span class="me-2"><i class="fa-solid fa-greater-than"></i></span>
+      </button>
+    </div>
+  </div>
+
+  <app-second-section-component [data]="childData"></app-second-section-component>
+
+</section>
+
+
+
+
+<section id="thirdSection" class="d-flex justify-content-center flex-column p-5">
+  <app-button class="text-center" [text]="'   التصنيفات'"></app-button>
+  <p class="fw-bold fs-1 text-white text-center"> استكشف حسب الموضوع</p>
+  <p class="lead text-center" style="color: rgba(255, 255, 255,0.7);">اعثر على محتوى مصمم حسب اهتماماتك
+  </p>
+  <app-third-section></app-third-section>
+
+</section>
+
+
+
+<section id="forthSection" class="p-5">
+  <div class="container">
+
+    <app-button [text]="'الأحدث'"></app-button>
+    <p class="text-white fw-bold fs-1 mt-3">أحدث المقالات </p>
+    <div class="d-flex justify-content-between align-items-center">
+      <p class="lead text-secondary fw-semibold"> محتوى جديد طازج من المطبعة </p>
+      <p routerLink="/blog/allCategorise" class="fw-bold" style="color:#FB5700 ; cursor: pointer;">عرض جميع المقالات<span class="me-2"><i
+            class="fa-solid fa-arrow-left-long"></i></span></p>
+
+    </div>
+    <app-forth-section [dataFromParent]="forthSectionData"></app-forth-section>
+  </div>
+
+
+</section>

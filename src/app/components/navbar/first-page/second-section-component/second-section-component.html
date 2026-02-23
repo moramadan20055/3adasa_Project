@@ -1,0 +1,42 @@
+@for (item of data; track $index ; let i = $index) {
+
+
+<div class="custom-card ">
+
+
+
+  <div class="image-side">
+    <img [src]="item.image" class="main-article-img" alt="Article Image">
+
+    <div class="featured-badge">
+      <span>مميز</span> <i class="fa-solid fa-star"></i>
+    </div>
+  </div>
+
+  <div class="content-side">
+    <div class="header-meta">
+      <app-button [text]='item.category'></app-button>
+      <span class="read-time"><i class="fa-regular fa-clock"></i> {{item.readTime}} </span>
+    </div>
+
+    <div class="text-body">
+      <h2 class="title"> {{item.title}}</h2>
+      <p class="description"> {{item.excerpt}}
+      </p>
+    </div>
+
+    <div class="footer-meta">
+      <div class="author-wrapper">
+        <img [src]="item.author.avatar" alt="Author" class="author-img">
+        <div class="author-text">
+          <span class="name">{{item.author.name}}</span>
+          <span class="date"> {{item.date}}</span>
+        </div>
+      </div>
+      <a href="#" class="read-link">اقرأ المقال <i class="fa-solid fa-arrow-left"></i></a>
+    </div>
+  </div>
+
+</div>
+
+}

@@ -1,0 +1,28 @@
+<div class="authors-grid">
+  <!-- Card 1 -->
+  @for (item of writers; track $index) {
+
+  <div class="author-card">
+    <div class="avatar-wrapper">
+      <img [src]="item.author.avatar" alt="سالم أحمد">
+      <span class="verified">&#10003;</span>
+    </div>
+    <h3 class="author-name"> {{item.author.name}}</h3>
+    <p class="author-role">{{item.author.role}}</p>
+    <div class="social-icons">
+      <a href="https://linkedin.com/company/adasah" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com/adasah" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://twitter.com/adasah" target="_blank"><i class="fa-brands fa-x"></i></a>
+    </div>
+  </div>
+  }
+
+
+
+
+
+
+
+
+
+</div>

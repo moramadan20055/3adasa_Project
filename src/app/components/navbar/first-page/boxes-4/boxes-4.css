@@ -1,0 +1,17 @@
+.text-color {
+  color: #fa9f1e !important;
+}
+.icons-color {
+  color: #ff6900;
+}
+.box {
+  padding-block: 15px;
+  padding-inline: 50px;
+  border-radius: 15px;
+  background-color: #161616cc;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+.box:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,32 @@
+.welcome-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 18px;
+    background-color: rgba(255, 87, 0, 0.08);
+    border: 1px solid rgba(255, 87, 0, 0.25);
+    border-radius: 50px;
+    gap: 12px;
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+}
+
+.badge-text {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.dot-main {
+    width: 10px;
+    height: 10px;
+    background-color: #ff5700;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(255, 87, 0, 0.8); 
+}
+
+.dot-small {
+    width: 6px;
+    height: 6px;
+    background-color: rgba(255, 87, 0, 0.5);
+    border-radius: 50%;
+}

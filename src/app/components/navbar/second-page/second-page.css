@@ -1,0 +1,115 @@
+.text-color {
+  color: rgb(250, 159, 30) !important;
+}
+
+.bg-color {
+  background-color: #fa9f1e !important;
+}
+
+#firstSection {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: white;
+  direction: rtl;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0a0a0a;
+  height: 50vh;
+}
+.first-btn {
+  background-color: #f36812;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.first-btn:hover {
+  margin-bottom: 10px;
+}
+.second-btn {
+  transition: all 0.3s ease;
+  position: relative;
+}
+.second-btn:hover {
+  background-color: rgba(250, 159, 30,0.3) !important;
+  color: #fa9f1e !important;
+  border-color:#fa9f1e ;
+}
+/* الحاوية الكبرى للهيدر */
+.filter-header {
+  background-color: #0b0b0b; /* أسود داكن جداً خلفية الشريط */
+  padding: 25px 0;
+  width: 100%;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+/* ترتيب العناصر داخلياً */
+.filter-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px;
+  margin: 0 auto;
+  direction: rtl; /* لضمان بدء الأزرار من اليمين والبحث يسار */
+  padding: 0 30px;
+}
+
+/* قائمة الأزرار */
+.categories-list {
+  display: flex;
+  gap: 12px;
+}
+
+.filter-btn {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #2a2a2a;
+  padding: 10px 22px;
+  border-radius: 14px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  background-color: #252525;
+}
+
+/* الزر النشط (جميع المقالات) باللون البرتقالي */
+.filter-btn.active {
+  background-color: #f37021; /* لون الهوية الخاص بك */
+  border-color: #f37021;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* حاوية البحث */
+.search-container {
+  position: relative;
+  width: 320px;
+}
+
+.search-input {
+  width: 100%;
+  background-color: #151515;
+  border: 1px solid #2a2a2a;
+  color: #fff;
+  padding: 12px 45px 12px 20px;
+  border-radius: 14px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-input::placeholder {
+  color: #666;
+}
+
+.search-icon {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+  font-size: 16px;
+}

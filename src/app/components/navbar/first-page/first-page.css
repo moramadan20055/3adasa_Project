@@ -1,0 +1,58 @@
+.text-color {
+  color: #fa9f1e !important;
+}
+
+.bg-color {
+  background-color: #fa9f1e !important;
+}
+
+#firstSection {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: white;
+  direction: rtl;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0a0a0a;
+  /* height: 100vh; */
+}
+.first-btn {
+  background-color: #f36812;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.first-btn:hover {
+  margin-bottom: 10px;
+}
+.second-btn {
+  transition: all 0.3s ease;
+  position: relative;
+}
+.second-btn:hover {
+  background-color: rgba(250, 159, 30, 0.3) !important;
+  color: #fa9f1e !important;
+  border-color: #fa9f1e;
+}
+#secondSection {
+  direction: rtl;
+  background-color: black;
+  /* margin-top: 25px; */
+  padding: 25px;
+}
+
+#thirdSection {
+  direction: rtl;
+  background-color: rgba(0, 0, 0, 0.9);
+  /* margin-top: 25px; */
+  padding: 0px;
+}
+#forthSection {
+  direction: rtl;
+  background-color: rgba(0, 0, 0, 0.9);
+  /* margin-top: 25px; */
+  padding: 0px;
+  background-color: black;
+}

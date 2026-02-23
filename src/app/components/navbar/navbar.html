@@ -1,0 +1,48 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary nav-color fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white  bg-main rounded-pill fw-bold px-3 py-2" href="#" routerLink="blog">ابدأ القراءة</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+
+    <div class="collapse navbar-collapse d-flex justify-content-between" id="navbarSupportedContent">
+      <ul class="navbar-nav  mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active " aria-current="page" href="#"><i
+              class="fa-solid fa-magnifying-glass search-icon"></i></a>
+        </li>
+
+
+      </ul>
+      <div class="nav-container">
+        <ul class="nav nav-pills custom-nav" id="pills-tab" role="tablist">
+
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" type="button" routerLink="about" routerLinkActive="active">من نحن</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" type="button" routerLink="blog" routerLinkActive="active" >المدونة</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-bs-toggle="pill" type="button" routerLink="home" routerLinkActive="active">الرئيسية</button>
+          </li>
+        </ul>
+      </div>
+      <div class="logo-wrapper d-flex align-items-center justify-content-end cursor-pointer" routerLink="home">
+        <div class="text-content text-end me-3">
+          <h1 class="logo-title m-0">عدسة</h1>
+          <p class="logo-subtitle m-0">عالم التصوير الفوتوغرافي</p>
+        </div>
+
+        <div class="logo-icon">
+          <div class="camera-shutter">
+            <img src="/logo-GdqARQRt.png" alt="Logo" width="80">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

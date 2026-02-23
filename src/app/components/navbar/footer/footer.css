@@ -1,0 +1,187 @@
+.main-footer {
+  background-color: #000;
+  color: #fff;
+  padding: 60px 5% 20px;
+  direction: rtl;
+}
+
+.footer-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 150px;
+}
+
+.col-title {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.col-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  right: 0;
+  width: 35px;
+  height: 2px;
+  background-color: #d4af37;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links li a {
+  color: #a0a0a0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.footer-links li a:hover {
+  color: #ff4500;
+  transform: translateX(-5px);
+}
+
+.footer-links li a:hover::before {
+  content: '‹';
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+.subscribe-section {
+  flex: 1.5;
+}
+
+.sub-text {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group input {
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.send-btn {
+  padding: 12px;
+  background-color: #ff4500;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.send-btn:hover {
+  background-color: #e03e00;
+}
+
+.footer-bottom-bar {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  color: #444;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .footer-wrap {
+    flex-direction: column;
+    text-align: center;
+  }
+  .col-title::after {
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+.brand-info {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin: 0;
+}
+
+.footer-logo img {
+  width: 50px;
+  height: auto;
+}
+
+.brand-desc {
+  color: #c5a059;
+  font-size: 1rem;
+  margin-top: -5px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+/* تنسيق حاوية الأيقونات */
+.social-icons {
+  display: flex;
+  gap: 12px; /* المسافة بين الأيقونات */
+  margin-top: 15px;
+}
+
+.icon-box {
+  width: 35px;
+  height: 35px;
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+}
+
+.icon-box:hover {
+  background-color: #ff4500;
+  border-color: #ff4500;
+  transform: translateY(-3px);
+}
